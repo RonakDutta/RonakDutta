@@ -1,6 +1,6 @@
 # 💫 About Me
 Hey! 👋 I'm **Ronak Dutta**, a Fullstack Developer who enjoys turning complex problems into elegant, functional digital solutions. 
-I work across the entire stack—from architecting clean frontend interfaces with React to designing robust REST APIs in Express and optimizing relational databases with PostgreSQL. I also have a strong foundation in C/C++ and Python, and care deeply about software quality and automated end-to-end testing with tools like Playwright.
+I work across the entire stack from architecting clean frontend interfaces with React to designing robust REST APIs in Express and optimizing relational databases with PostgreSQL. I also have a strong foundation in C/C++ and Python, and care deeply about software quality and automated end-to-end testing with tools like Playwright.
 - 🚀 **My Focus:** Fullstack Web Development & Test Automation
 - 🛠️ **My Current Projects:** Building robust web services and automation pipelines
 - 🎯 **My Goals:** Contributing more to open source and mastering distributed systems
