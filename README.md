@@ -1,6 +1,9 @@
-# 💫 About Me:
-I'm currently working as Fullstack developer
-
+# 💫 About Me
+Hey! 👋 I'm **Ronak Dutta**, a Fullstack Developer who enjoys turning complex problems into elegant, functional digital solutions. 
+I work across the entire stack—from architecting clean frontend interfaces with React to designing robust REST APIs in Express and optimizing relational databases with PostgreSQL. I also have a strong foundation in C/C++ and Python, and care deeply about software quality and automated end-to-end testing with tools like Playwright.
+- 🚀 **My Focus:** Fullstack Web Development & Test Automation
+- 🛠️ **My Current Projects:** Building robust web services and automation pipelines
+- 🎯 **My Goals:** Contributing more to open source and mastering distributed systems
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ronak-dutta) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ronakdutta100@gmail.com) 
@@ -12,16 +15,7 @@ I'm currently working as Fullstack developer
 ![](https://streak-stats.demolab.com/?user=ronakdutta&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=ronakdutta&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ronakdutta&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ronakdutta&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
----
-[![](https://komarev.com/ghpvc/?username=ronakdutta&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
