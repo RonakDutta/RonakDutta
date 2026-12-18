@@ -1,0 +1,21 @@
+<svg width="900" height="72" viewBox="0 0 900 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footGrad" x1="0" y1="0" x2="900" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1a1b26"/>
+      <stop offset="50%" stop-color="#24283b"/>
+      <stop offset="100%" stop-color="#1a1b26"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7aa2f7"/>
+      <stop offset="50%" stop-color="#bb9af7"/>
+      <stop offset="100%" stop-color="#7dcfff"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="72" rx="12" fill="url(#footGrad)" stroke="#292e42" stroke-width="1.5"/>
+  <rect x="0" y="0" width="900" height="2.5" rx="1" fill="url(#lineGrad)"/>
+  <circle cx="28" cy="36" r="4.5" fill="#9ece6a">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="44" y="40" fill="#a9b1d6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">STATUS: <tspan fill="#9ece6a">ONLINE</tspan>  //  THEME: <tspan fill="#bb9af7">TOKYO NIGHT</tspan></text>
+  <text x="874" y="40" text-anchor="end" fill="#7aa2f7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">ronak.is-a.dev</text>
+</svg>

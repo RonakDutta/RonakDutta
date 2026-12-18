@@ -1,40 +1,99 @@
-<!-- Tokyo Night Profile README -->
-
-<h1 align="center">Hey! 👋 I'm Ronak Dutta</h1>
+<!-- Tokyo Night Bento & Interactive Profile README -->
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Fullstack+Developer+%E2%80%A2+New+Delhi;React%2C+Node.js%2C+Express+%26+PostgreSQL;Building+Agentic+AI+%26+Playwright+Automation;Exploring+Distributed+Systems+%26+Open+Source" alt="Typing SVG" />
-  </a>
+  <img src="./assets/tokyo-hero.svg" width="100%" alt="Ronak Dutta — Tokyo Night Hero" />
 </p>
 
 <p align="center">
   <a href="https://ronak.is-a.dev/">
-    <img src="https://img.shields.io/badge/Portfolio-1a1b27?style=for-the-badge&logo=googlechrome&logoColor=7aa2f7" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-1a1b26?style=for-the-badge&logo=googlechrome&logoColor=7aa2f7" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com/in/ronak-dutta">
-    <img src="https://img.shields.io/badge/LinkedIn-1a1b27?style=for-the-badge&logo=linkedin&logoColor=7aa2f7" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-1a1b26?style=for-the-badge&logo=linkedin&logoColor=7aa2f7" alt="LinkedIn" />
   </a>
   <a href="mailto:ronakdutta100@gmail.com">
-    <img src="https://img.shields.io/badge/Email-1a1b27?style=for-the-badge&logo=gmail&logoColor=bb9af7" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-1a1b26?style=for-the-badge&logo=gmail&logoColor=bb9af7" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=RonakDutta&label=Profile%20Views&color=7aa2f7&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=RonakDutta&label=Views&color=7aa2f7&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
 
-### 💫 About Me
+### 🖥️ `neofetch --user ronak`
 
-I'm a **Fullstack Developer** from New Delhi who loves building practical web apps and figuring out how things work under the hood.
+<p align="center">
+  <img src="./assets/neofetch.svg" width="100%" alt="Ronak Dutta Neofetch Card" />
+</p>
 
-I work mostly with **React, Node.js, Express, and PostgreSQL** across the stack, along with **Python, TypeScript, C/C++, Java**, and testing/automation with **Playwright**—plus recent experiments in **Agentic AI**.
+---
 
-```yml
-ronak:
-  currently: "Working as a Fullstack Developer"
-  learning: ["Distributed Systems", "Agentic AI", "Open Source"]
-  interested_in: "Building useful projects & writing cleaner code"
-  fun_fact: "I might be funny"
+### 🚀 Featured Builds
+
+<table align="center">
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/RonakDutta/boost-your-startup">
+        <img src="./assets/card-boost.svg" width="100%" alt="boost-your-startup" />
+      </a>
+      <br />
+      <sub><a href="https://github.com/RonakDutta/boost-your-startup">GitHub Repo</a></sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/RonakDutta/fact-knowledge-layer">
+        <img src="./assets/card-fact.svg" width="100%" alt="fact-knowledge-layer" />
+      </a>
+      <br />
+      <sub><a href="https://github.com/RonakDutta/fact-knowledge-layer">GitHub Repo</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/RonakDutta/safarsaathi">
+        <img src="./assets/card-safarsaathi.svg" width="100%" alt="safarsaathi" />
+      </a>
+      <br />
+      <sub><a href="https://github.com/RonakDutta/safarsaathi">GitHub Repo</a> · <a href="https://safarsaathi-three.vercel.app">Live Demo</a></sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/RonakDutta/ats-workplace">
+        <img src="./assets/card-ats.svg" width="100%" alt="ats-workplace" />
+      </a>
+      <br />
+      <sub><a href="https://github.com/RonakDutta/ats-workplace">GitHub Repo</a> · <a href="https://ats-workplace.vercel.app">Live Demo</a></sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🕹️ Contribution Arcade & 3D Tokyo Skyline
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RonakDutta/RonakDutta/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RonakDutta/RonakDutta/output/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/RonakDutta/RonakDutta/output/pacman-contribution-graph-dark.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-tokyo-night.svg" width="100%" alt="3D Isometric Tokyo Night Contributions" />
+</p>
+
+---
+
+### ⚡ How I Ship
+
+```mermaid
+%%{init: {'theme': 'base', 'themeVariables': { 'darkMode': true, 'background': '#1a1b26', 'primaryColor': '#24283b', 'primaryTextColor': '#c0caf5', 'primaryBorderColor': '#7aa2f7', 'lineColor': '#bb9af7', 'secondaryColor': '#1f2335', 'tertiaryColor': '#292e42', 'edgeLabelBackground': '#1a1b26' }}}%%
+flowchart LR
+    A["💡 Idea / Problem"] --> B["🎨 React / TypeScript UI"]
+    B --> C["⚙️ Node.js · FastAPI"]
+    C --> D["🧠 Agentic AI & ML"]
+    C --> E[("🗄️ PostgreSQL")]
+    D --> F["🎭 Playwright E2E"]
+    E --> F
+    F --> G["🚀 Ship & Iterate"]
 ```
 
 ---
@@ -46,37 +105,9 @@ ronak:
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Playwright-1a1b27?style=for-the-badge&logo=playwright&logoColor=2EAD33" alt="Playwright" />
-</p>
-
----
-
-### 🚀 Featured Projects
-
-| Project | Focus | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **boost-your-startup** | Agentic AI project for startup growth & code review | `Python` | [Repo](https://github.com/RonakDutta/boost-your-startup) |
-| **safarsaathi** | Hourly driver-on-demand & cab booking platform with Razorpay & Twilio | `React`, `Node.js`, `PostgreSQL` | [Repo](https://github.com/RonakDutta/safarsaathi) · [Live](https://safarsaathi-three.vercel.app) |
-| **ats-workplace** | Full-stack ATS & resume-to-JD matching app with a Python ML service | `JavaScript`, `Node.js`, `Python` | [Repo](https://github.com/RonakDutta/ats-workplace) · [Live](https://ats-workplace.vercel.app) |
-| **udaan-scholarship-finder** | Scholarship discovery, eligibility checks & OCR document prep for students | `JavaScript`, `Tesseract OCR` | [Repo](https://github.com/sanskriti49/udaan-scholarship-finder) · [Live](https://udaan-scholarship-finder.vercel.app) |
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=RonakDutta&theme=tokyonight&hide_border=true&show_icons=true&include_all_commits=true&count_private=false" height="175" alt="Ronak Dutta GitHub Stats" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=RonakDutta&theme=tokyonight&hide_border=true&layout=compact&langs_count=6" height="175" alt="Most Used Languages" />
+  <img src="https://img.shields.io/badge/Playwright-1a1b26?style=for-the-badge&logo=playwright&logoColor=2EAD33" alt="Playwright" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=RonakDutta&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-### ✍️ Random Dev Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
+  <img src="./assets/tokyo-footer.svg" width="100%" alt="Tokyo Night Status Footer" />
 </p>
