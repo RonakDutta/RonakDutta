@@ -3,17 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://ronak.is-a.dev/">
-    <img src="./assets/link-web.svg" height="32" alt="ronak.is-a.dev" />
-  </a>
+  <a href="https://ronak.is-a.dev/"><img src="./assets/link-web.svg" height="36" alt="ronak.is-a.dev" /></a>
   &nbsp;
-  <a href="https://linkedin.com/in/ronak-dutta">
-    <img src="./assets/link-linkedin.svg" height="32" alt="LinkedIn" />
-  </a>
+  <a href="https://linkedin.com/in/ronak-dutta"><img src="./assets/link-linkedin.svg" height="36" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="mailto:ronakdutta100@gmail.com">
-    <img src="./assets/link-email.svg" height="32" alt="Email" />
-  </a>
+  <a href="mailto:ronakdutta100@gmail.com"><img src="./assets/link-email.svg" height="36" alt="Email" /></a>
 </p>
 
 ---
