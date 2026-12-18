@@ -73,21 +73,7 @@
 
 ---
 
-### ⚡ How I Ship
 
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': { 'darkMode': true, 'background': '#1a1b26', 'primaryColor': '#24283b', 'primaryTextColor': '#c0caf5', 'primaryBorderColor': '#7aa2f7', 'lineColor': '#bb9af7', 'secondaryColor': '#1f2335', 'tertiaryColor': '#292e42', 'edgeLabelBackground': '#1a1b26' }}}%%
-flowchart LR
-    A["Idea"] --> B["React & TypeScript"]
-    B --> C["Node.js · FastAPI"]
-    C --> D["Agentic AI & ML"]
-    C --> E[("PostgreSQL")]
-    D --> F["Playwright E2E"]
-    E --> F
-    F --> G["Ship & Iterate"]
-```
-
----
 
 ### 💻 Tech Stack
 
