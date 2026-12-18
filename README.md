@@ -3,11 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://ronak.is-a.dev/"><img src="./assets/link-web.svg" height="36" alt="ronak.is-a.dev" /></a>
-  &nbsp;
-  <a href="https://linkedin.com/in/ronak-dutta"><img src="./assets/link-linkedin.svg" height="36" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="mailto:ronakdutta100@gmail.com"><img src="./assets/link-email.svg" height="36" alt="Email" /></a>
+  <a href="https://ronak.is-a.dev/">ronak.is-a.dev</a> &nbsp;·&nbsp;
+  <a href="https://linkedin.com/in/ronak-dutta">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:ronakdutta100@gmail.com">ronakdutta100@gmail.com</a>
 </p>
 
 ---
@@ -36,7 +34,7 @@
         <img src="./assets/card-business.svg" width="100%" alt="Business 4.0" />
       </a>
       <br />
-      <sub><a href="https://github.com/RonakDutta/business">GitHub Repo</a> · <a href="https://business40.vercel.app">Live Demo</a></sub>
+      <sub><a href="https://github.com/RonakDutta/business">GitHub Repo</a> · <a href="https://business40.vercel.app">Demo</a></sub>
     </td>
   </tr>
   <tr>
@@ -45,14 +43,14 @@
         <img src="./assets/card-safarsaathi.svg" width="100%" alt="safarsaathi" />
       </a>
       <br />
-      <sub><a href="https://github.com/RonakDutta/safarsaathi">GitHub Repo</a> · <a href="https://safarsaathi-three.vercel.app">Live Demo</a></sub>
+      <sub><a href="https://github.com/RonakDutta/safarsaathi">GitHub Repo</a> · <a href="https://safarsaathi-three.vercel.app">Demo</a></sub>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/RonakDutta/ats-workplace">
         <img src="./assets/card-ats.svg" width="100%" alt="ats-workplace" />
       </a>
       <br />
-      <sub><a href="https://github.com/RonakDutta/ats-workplace">GitHub Repo</a> · <a href="https://ats-workplace.vercel.app">Live Demo</a></sub>
+      <sub><a href="https://github.com/RonakDutta/ats-workplace">GitHub Repo</a> · <a href="https://ats-workplace.vercel.app">Demo</a></sub>
     </td>
   </tr>
 </table>
@@ -98,5 +96,5 @@ flowchart LR
 </p>
 
 <p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Status Footer" />
+  <img src="./assets/footer.svg" width="100%" alt="Footer" />
 </p>

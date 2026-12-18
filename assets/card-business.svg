@@ -3,8 +3,6 @@
   <rect x="0" y="0" width="420" height="3" rx="1.5" fill="#7dcfff"/>
 
   <text x="20" y="34" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Business 4.0</text>
-  <circle cx="310" cy="29" r="3.5" fill="#9ece6a"/>
-  <text x="319" y="33" fill="#a9b1d6" font-family="ui-monospace, monospace" font-size="11.5">Live · App</text>
 
   <text x="20" y="64" fill="#a9b1d6" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Community growth platform with interactive</text>
   <text x="20" y="84" fill="#a9b1d6" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Three.js/GSAP UI &amp; Neon Postgres backend.</text>
