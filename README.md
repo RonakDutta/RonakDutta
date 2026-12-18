@@ -1,20 +1,19 @@
-<!-- Tokyo Night Bento & Interactive Profile README -->
-
 <p align="center">
-  <img src="./assets/tokyo-hero.svg" width="100%" alt="Ronak Dutta — Tokyo Night Hero" />
+  <img src="./assets/hero.svg" width="100%" alt="Ronak Dutta" />
 </p>
 
 <p align="center">
   <a href="https://ronak.is-a.dev/">
-    <img src="https://img.shields.io/badge/Portfolio-1a1b26?style=for-the-badge&logo=googlechrome&logoColor=7aa2f7" alt="Portfolio" />
+    <img src="./assets/link-web.svg" height="32" alt="ronak.is-a.dev" />
   </a>
+  &nbsp;
   <a href="https://linkedin.com/in/ronak-dutta">
-    <img src="https://img.shields.io/badge/LinkedIn-1a1b26?style=for-the-badge&logo=linkedin&logoColor=7aa2f7" alt="LinkedIn" />
+    <img src="./assets/link-linkedin.svg" height="32" alt="LinkedIn" />
   </a>
+  &nbsp;
   <a href="mailto:ronakdutta100@gmail.com">
-    <img src="https://img.shields.io/badge/Email-1a1b26?style=for-the-badge&logo=gmail&logoColor=bb9af7" alt="Email" />
+    <img src="./assets/link-email.svg" height="32" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=RonakDutta&label=Views&color=7aa2f7&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
@@ -22,7 +21,7 @@
 ### 🖥️ `neofetch --user ronak`
 
 <p align="center">
-  <img src="./assets/neofetch.svg" width="100%" alt="Ronak Dutta Neofetch Card" />
+  <img src="./assets/neofetch.svg" width="100%" alt="Ronak Dutta System Info" />
 </p>
 
 ---
@@ -39,11 +38,11 @@
       <sub><a href="https://github.com/RonakDutta/boost-your-startup">GitHub Repo</a></sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/RonakDutta/fact-knowledge-layer">
-        <img src="./assets/card-fact.svg" width="100%" alt="fact-knowledge-layer" />
+      <a href="https://github.com/RonakDutta/business">
+        <img src="./assets/card-business.svg" width="100%" alt="Business 4.0" />
       </a>
       <br />
-      <sub><a href="https://github.com/RonakDutta/fact-knowledge-layer">GitHub Repo</a></sub>
+      <sub><a href="https://github.com/RonakDutta/business">GitHub Repo</a> · <a href="https://business40.vercel.app">Live Demo</a></sub>
     </td>
   </tr>
   <tr>
@@ -66,7 +65,7 @@
 
 ---
 
-### 🕹️ Contribution Arcade & 3D Tokyo Skyline
+### 🕹️ Contribution Arcade & 3D Skyline
 
 <p align="center">
   <picture>
@@ -77,7 +76,7 @@
 </p>
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-tokyo-night.svg" width="100%" alt="3D Isometric Tokyo Night Contributions" />
+  <img src="./profile-3d-contrib/night-skyline.svg" width="100%" alt="3D Isometric Contribution Skyline" />
 </p>
 
 ---
@@ -87,13 +86,13 @@
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': { 'darkMode': true, 'background': '#1a1b26', 'primaryColor': '#24283b', 'primaryTextColor': '#c0caf5', 'primaryBorderColor': '#7aa2f7', 'lineColor': '#bb9af7', 'secondaryColor': '#1f2335', 'tertiaryColor': '#292e42', 'edgeLabelBackground': '#1a1b26' }}}%%
 flowchart LR
-    A["💡 Idea / Problem"] --> B["🎨 React / TypeScript UI"]
-    B --> C["⚙️ Node.js · FastAPI"]
-    C --> D["🧠 Agentic AI & ML"]
-    C --> E[("🗄️ PostgreSQL")]
-    D --> F["🎭 Playwright E2E"]
+    A["Idea"] --> B["React & TypeScript"]
+    B --> C["Node.js · FastAPI"]
+    C --> D["Agentic AI & ML"]
+    C --> E[("PostgreSQL")]
+    D --> F["Playwright E2E"]
     E --> F
-    F --> G["🚀 Ship & Iterate"]
+    F --> G["Ship & Iterate"]
 ```
 
 ---
@@ -105,9 +104,5 @@ flowchart LR
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Playwright-1a1b26?style=for-the-badge&logo=playwright&logoColor=2EAD33" alt="Playwright" />
-</p>
-
-<p align="center">
-  <img src="./assets/tokyo-footer.svg" width="100%" alt="Tokyo Night Status Footer" />
+  <img src="./assets/footer.svg" width="100%" alt="Status Footer" />
 </p>

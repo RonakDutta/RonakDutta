@@ -12,30 +12,27 @@
   </defs>
 
   <rect width="860" height="300" rx="14" fill="url(#bgCard)" stroke="#292e42" stroke-width="1.5"/>
-  <!-- Top Window Bar -->
   <path d="M0 14 C0 6.268 6.268 0 14 0 H846 C853.732 0 860 6.268 860 14 V36 H0 V14 Z" fill="#24283b"/>
   <circle cx="22" cy="18" r="5.5" fill="#f7768e"/>
   <circle cx="40" cy="18" r="5.5" fill="#e0af68"/>
   <circle cx="58" cy="18" r="5.5" fill="#9ece6a"/>
-  <text x="430" y="22" text-anchor="middle" fill="#a9b1d6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">kitty — neofetch --config tokyo-night.conf</text>
+  <text x="430" y="22" text-anchor="middle" fill="#a9b1d6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">kitty — neofetch</text>
 
-  <!-- Left Emblem: Stylized Neon Torii + Moon -->
+  <!-- Left Emblem -->
   <rect x="28" y="58" width="224" height="214" rx="12" fill="#16161e" stroke="#292e42" stroke-width="1"/>
   <circle cx="140" cy="138" r="52" fill="#7aa2f7" fill-opacity="0.1" stroke="#7aa2f7" stroke-opacity="0.35" stroke-width="1"/>
-  <!-- Torii Gate Vector -->
   <path d="M74 108 Q140 94 206 108 L202 117 Q140 105 78 117 Z" fill="url(#torii)"/>
   <rect x="88" y="128" width="104" height="7" rx="3" fill="url(#torii)"/>
   <rect x="102" y="114" width="11" height="96" rx="2" fill="url(#torii)"/>
   <rect x="167" y="114" width="11" height="96" rx="2" fill="url(#torii)"/>
   <rect x="135" y="112" width="10" height="17" rx="2" fill="#bb9af7"/>
-  <!-- Moon Reflection / Water lines -->
   <line x1="86" y1="224" x2="194" y2="224" stroke="#7dcfff" stroke-opacity="0.6" stroke-width="2" stroke-linecap="round"/>
   <line x1="104" y1="233" x2="176" y2="233" stroke="#bb9af7" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
-  <text x="140" y="256" text-anchor="middle" fill="#565f89" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">TOKYO NIGHT // v2.0</text>
+  <text x="140" y="256" text-anchor="middle" fill="#565f89" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">NEW DELHI // IN</text>
 
   <!-- Right Neofetch Info -->
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">
-    <text x="282" y="76" fill="#7aa2f7" font-weight="700">ronak<tspan fill="#c0caf5">@</tspan><tspan fill="#bb9af7">github</tspan></text>
+    <text x="282" y="76" fill="#7aa2f7" font-weight="700">ronak <tspan fill="#565f89">@</tspan> <tspan fill="#bb9af7">github</tspan></text>
     <text x="282" y="94" fill="#414868">──────────────────────────────────────────</text>
 
     <text x="282" y="118" fill="#7dcfff" font-weight="700">Role     <tspan fill="#c0caf5" font-weight="400">Fullstack Developer (New Delhi, IN)</tspan></text>

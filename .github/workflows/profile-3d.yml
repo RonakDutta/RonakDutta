@@ -8,7 +8,7 @@ on:
     branches:
       - main
     paths-ignore:
-      - "profile-3d-contrib/**"
+      - "profile-3d-contrib/*.svg"
 
 permissions:
   contents: write
@@ -32,4 +32,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git pull --rebase
           git add -A
-          git diff --staged --quiet || (git commit -m "Update Tokyo Night 3D contribution graph" && git push)
+          git diff --staged --quiet || (git commit -m "Update 3D contribution skyline" && git push)
