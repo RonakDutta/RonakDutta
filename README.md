@@ -1,12 +1,10 @@
 <!-- Tokyo Night Profile README -->
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wavy&color=0:1a1b27,50:24283b,100:7aa2f7&height=190&section=header&text=Ronak%20Dutta&fontColor=c0caf5&fontSize=42&fontAlignY=38&desc=Fullstack%20Developer%20%E2%80%A2%20New%20Delhi&descColor=7aa2f7&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Ronak Dutta Header Banner" />
-</p>
+<h1 align="center">Hey! 👋 I'm Ronak Dutta</h1>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=580&lines=Fullstack+Developer+%E2%80%A2+React%2C+Node.js+%26+PostgreSQL;Building+Agentic+AI+%26+Automation+Tools;Exploring+Distributed+Systems+%26+Open+Source" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Fullstack+Developer+%E2%80%A2+New+Delhi;React%2C+Node.js%2C+Express+%26+PostgreSQL;Building+Agentic+AI+%26+Playwright+Automation;Exploring+Distributed+Systems+%26+Open+Source" alt="Typing SVG" />
   </a>
 </p>
 
@@ -27,7 +25,7 @@
 
 ### 💫 About Me
 
-Hey! 👋 I'm **Ronak Dutta**, a Fullstack Developer from New Delhi who loves building things and figuring out how they work under the hood.
+I'm a **Fullstack Developer** from New Delhi who loves building practical web apps and figuring out how things work under the hood.
 
 I work mostly with **React, Node.js, Express, and PostgreSQL** across the stack, along with **Python, TypeScript, C/C++, Java**, and testing/automation with **Playwright**—plus recent experiments in **Agentic AI**.
 
@@ -44,7 +42,11 @@ ronak:
 ### 💻 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,postgres,ts,js,py,c,cpp,java,playwright,html,css,git&theme=dark&perline=7" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,postgres,ts,js,py,c,cpp,java,html,css,git,github&theme=dark&perline=7" alt="Tech Stack" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Playwright-1a1b27?style=for-the-badge&logo=playwright&logoColor=2EAD33" alt="Playwright" />
 </p>
 
 ---
@@ -71,18 +73,10 @@ ronak:
   <img src="https://streak-stats.demolab.com/?user=RonakDutta&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RonakDutta&bg_color=1a1b27&color=c0caf5&line=7aa2f7&point=bb9af7&area=true&hide_border=true" alt="Contribution Activity Graph" />
-</p>
-
 ---
 
 ### ✍️ Random Dev Quote
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=wavy&color=0:1a1b27,50:24283b,100:7aa2f7&height=100&section=footer" width="100%" alt="Footer Banner" />
 </p>
