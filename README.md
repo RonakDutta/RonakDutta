@@ -1,86 +1,78 @@
-<p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Ronak Dutta" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./eclipse/dark.svg">
+  <img src="./eclipse/light.svg" width="100%" alt="Ronak Dutta, under a solar eclipse whose rays are a year of GitHub activity">
+</picture>
 
 <p align="center">
-  <a href="https://ronak.is-a.dev/">ronak.is-a.dev</a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/ronak-dutta">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:ronakdutta100@gmail.com">ronakdutta100@gmail.com</a>
+  <sub>The corona is my last year on GitHub. Every ray is one day, longer when I was busier, and the bright point is today.<br>It <a href="./eclipse/draw.py">redraws itself</a> every night.</sub>
 </p>
 
----
+<br>
 
-### 🖥️ `neofetch --user ronak`
+I'm a software engineer in New Delhi. I build full-stack products and AI agents, and I'm finishing a B.Tech in Industrial IoT at GGSIPU. From June to September 2026 I interned at RARS Innoventa, working on a B2B marketplace and a community platform.
 
-<p align="center">
-  <img src="./assets/neofetch.svg" width="100%" alt="Ronak Dutta System Info" />
-</p>
+Most of what I know came from building things and then fixing what broke.
 
----
+**[Portfolio](https://ronak.is-a.dev)** &nbsp;&nbsp;&nbsp; **[Resume](https://ronak.is-a.dev/resume.pdf)** &nbsp;&nbsp;&nbsp; **[LinkedIn](https://linkedin.com/in/ronak-dutta)** &nbsp;&nbsp;&nbsp; **[Email](mailto:ronakdutta100@gmail.com)**
 
-### 🚀 Featured Builds
+<br>
 
-<table align="center">
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/RonakDutta/boost-your-startup">
-        <img src="./assets/card-boost.svg" width="100%" alt="boost-your-startup" />
-      </a>
-      <br />
-      <sub><a href="https://github.com/RonakDutta/boost-your-startup">GitHub Repo</a></sub>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/RonakDutta/business">
-        <img src="./assets/card-business.svg" width="100%" alt="Business 4.0" />
-      </a>
-      <br />
-      <sub><a href="https://github.com/RonakDutta/business">GitHub Repo</a> · <a href="https://business40.vercel.app">Demo</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/RonakDutta/safarsaathi">
-        <img src="./assets/card-safarsaathi.svg" width="100%" alt="safarsaathi" />
-      </a>
-      <br />
-      <sub><a href="https://github.com/RonakDutta/safarsaathi">GitHub Repo</a> · <a href="https://safarsaathi-three.vercel.app">Demo</a></sub>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/RonakDutta/ats-workplace">
-        <img src="./assets/card-ats.svg" width="100%" alt="ats-workplace" />
-      </a>
-      <br />
-      <sub><a href="https://github.com/RonakDutta/ats-workplace">GitHub Repo</a> · <a href="https://ats-workplace.vercel.app">Demo</a></sub>
-    </td>
-  </tr>
-</table>
+## Things I've built
 
----
+Each one gets its own eclipse. Here, every ray is a commit, longer for the bigger ones.
 
-### 🕹️ Contribution Arcade & 3D Skyline
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./eclipse/boost-your-startup-dark.svg">
+  <img src="./eclipse/boost-your-startup-light.svg" align="left" width="150" alt="Eclipse drawn from the commits in boost-your-startup">
+</picture>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RonakDutta/RonakDutta/output/pacman-contribution-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RonakDutta/RonakDutta/output/pacman-contribution-graph.svg" />
-    <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/RonakDutta/RonakDutta/output/pacman-contribution-graph-dark.svg" width="100%" />
-  </picture>
-</p>
+### [boost-your-startup](https://github.com/RonakDutta/boost-your-startup)
 
-<p align="center">
-  <img src="./profile-3d-contrib/night-skyline.svg" width="100%" alt="3D Isometric Contribution Skyline" />
-</p>
+Give it a startup idea and one agent builds the case while another tries to kill it. Give it a Python repo and it traces the bug to a line, then a checker with no AI in it confirms the file, the line and the quoted code really exist.
 
----
+[Code](https://github.com/RonakDutta/boost-your-startup) &nbsp;&nbsp; <sub>Python, LangGraph, FastAPI, React</sub>
 
+<br clear="left">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./eclipse/ats-workplace-dark.svg">
+  <img src="./eclipse/ats-workplace-light.svg" align="left" width="150" alt="Eclipse drawn from the commits in ATS Workplace">
+</picture>
 
-### 💻 Tech Stack
+### [ATS Workplace](https://github.com/RonakDutta/ats-workplace)
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,postgres,ts,js,py,c,cpp,java,html,css,git,github&theme=dark&perline=7" alt="Tech Stack" />
-</p>
+Ranks a stack of resumes against one job description. The score blends exact skill matches with closeness in meaning, and a strictness setting decides how much each one counts. It also tells you which skills are missing.
 
-<p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Footer" />
-</p>
+[Code](https://github.com/RonakDutta/ats-workplace) &nbsp;&nbsp; [Live](https://ats-workplace.vercel.app) &nbsp;&nbsp; <sub>React, Node.js, PostgreSQL, FastAPI, spaCy</sub>
+
+<br clear="left">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./eclipse/safarsaathi-dark.svg">
+  <img src="./eclipse/safarsaathi-light.svg" align="left" width="150" alt="Eclipse drawn from the commits in SafarSaathi">
+</picture>
+
+### [SafarSaathi](https://github.com/RonakDutta/safarsaathi)
+
+Hire a driver by the hour at one flat rate. The driver can't close the ride until you hand over a 4-digit PIN that was sent only to your WhatsApp. Pay through Razorpay or in cash.
+
+[Code](https://github.com/RonakDutta/safarsaathi) &nbsp;&nbsp; [Live](https://safarsaathi-three.vercel.app) &nbsp;&nbsp; <sub>React, Express, PostgreSQL, Razorpay, Twilio</sub>
+
+<br clear="left">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./eclipse/business-dark.svg">
+  <img src="./eclipse/business-light.svg" align="left" width="150" alt="Eclipse drawn from the commits in Business 4.0">
+</picture>
+
+### [Business 4.0](https://github.com/RonakDutta/business)
+
+The home of a New Delhi meetup community: events, RSVPs, photo albums and an admin panel to run it all. On the sign-up page, your name badge fills itself in as you type.
+
+[Code](https://github.com/RonakDutta/business) &nbsp;&nbsp; [Live](https://business40.vercel.app) &nbsp;&nbsp; <sub>React, Three.js, Express, PostgreSQL</sub>
+
+<br clear="left">
+
+## What I work with
+
+Mostly React, Node.js, Express, PostgreSQL, Python and FastAPI. Also TypeScript, Next.js, Tailwind, Redux, MongoDB, MySQL, Java and C++.
