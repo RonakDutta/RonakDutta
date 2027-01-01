@@ -3,9 +3,7 @@
   <img src="./eclipse/light.svg" width="100%" alt="Ronak Dutta, under a solar eclipse whose rays are a year of GitHub activity">
 </picture>
 
-<p align="center">
-  <sub>The corona is my last year on GitHub. Every ray is one day, longer when I was busier, and the bright point is today.<br>It <a href="./eclipse/draw.py">redraws itself</a> every night.</sub>
-</p>
+
 
 <br>
 
